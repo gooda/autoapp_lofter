@@ -1,0 +1,118 @@
+{
+  "_meta": {
+    "id": "695f4fc8b148f1fb9ff4e8fb",
+    "version": "1.0.2",
+    "exportedAt": "2026-01-11T10:24:20.682Z"
+  },
+  "name": "lofter",
+  "description": "",
+  "category": "functional",
+  "categoryId": "688c69f84c015be9c441a5c1",
+  "categoryName": "Default",
+  "priority": "medium",
+  "status": "draft",
+  "tags": [],
+  "applications": {
+    "ids": [
+      "695e2e931ba527f63369215d"
+    ],
+    "names": [
+      "老福特"
+    ]
+  },
+  "appVersion": {
+    "min": null,
+    "recorded": null
+  },
+  "steps": [
+    {
+      "stepNumber": 1,
+      "action": "wait",
+      "description": "等待广告",
+      "value": "10000",
+      "matchThreshold": 0.8,
+      "matchMethod": "template"
+    },
+    {
+      "stepNumber": 2,
+      "action": "click",
+      "description": "首页发布",
+      "locatorImageId": "695f4fbdb148f1fb9ff4e8ec",
+      "regionScreenshotId": "695f4fbdb148f1fb9ff4e8ec",
+      "coordinates": {
+        "x": 0.5013045434098066,
+        "y": 0.9316235565819861
+      },
+      "locatorCoordX": 0.5013045434098066,
+      "locatorCoordY": 0.9316235565819861,
+      "matchThreshold": 0.8,
+      "matchMethod": "adaptive"
+    },
+    {
+      "stepNumber": 3,
+      "action": "click",
+      "description": "发布文字",
+      "locatorImageId": "695f5718f223b6cf067e42f0",
+      "regionScreenshotId": "695f5718f223b6cf067e42f0",
+      "coordinates": {
+        "x": 0.2748238116659169,
+        "y": 0.7211478060046189
+      },
+      "locatorCoordX": 0.2748238116659169,
+      "locatorCoordY": 0.7211478060046189,
+      "matchThreshold": 0.8,
+      "matchMethod": "adaptive"
+    },
+    {
+      "stepNumber": 4,
+      "action": "click",
+      "description": "激活标题输入",
+      "locatorImageId": "695f50c8b148f1fb9ff4e969",
+      "regionScreenshotId": "695f50c8b148f1fb9ff4e969",
+      "matchThreshold": 0.8,
+      "matchMethod": "adaptive"
+    },
+    {
+      "stepNumber": 5,
+      "action": "input-text",
+      "description": "输入文本: \"这里是标题\"",
+      "value": "这里是标题",
+      "matchThreshold": 0.8,
+      "matchMethod": "template"
+    },
+    {
+      "stepNumber": 6,
+      "action": "click",
+      "description": "激活正文输入",
+      "locatorImageId": "695f5127b148f1fb9ff4e9ef",
+      "regionScreenshotId": "695f5127b148f1fb9ff4e9ef",
+      "matchThreshold": 0.8,
+      "matchMethod": "adaptive"
+    },
+    {
+      "stepNumber": 7,
+      "action": "input-text",
+      "description": "输入文本: \"这里是正文内容\"",
+      "value": "这里是正文内容",
+      "matchThreshold": 0.8,
+      "matchMethod": "template"
+    },
+    {
+      "stepNumber": 8,
+      "action": "click",
+      "description": "收起键盘",
+      "locatorImageId": "695f51dbb148f1fb9ff4ead9",
+      "regionScreenshotId": "695f51dbb148f1fb9ff4ead9",
+      "matchThreshold": 0.8,
+      "matchMethod": "adaptive"
+    }
+  ],
+  "blueprint": null,
+  "prerequisites": [],
+  "expectedResults": [],
+  "testData": null,
+  "timestamps": {
+    "created": "2026-01-08T06:33:44.190Z",
+    "updated": "2026-01-11T10:24:20.332Z"
+  }
+}
